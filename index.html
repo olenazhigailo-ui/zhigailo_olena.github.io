@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="345 Relief Cream від Dr. Althea. Зволоження та догляд за захисним бар’єром шкіри.">
+  <title>345 Relief Cream — Dr. Althea</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    if (!location.hash && performance.getEntriesByType('navigation')[0]?.type !== 'back_forward') {
+      const page = document.documentElement;
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      page.classList.add('is-loading');
+      if (reduced) page.classList.add('is-loading-reduced');
+      window.landingWatchdog = setTimeout(() => {
+        if (!page.classList.contains('is-loading')) return;
+        const revealed = page.classList.contains('is-revealing');
+        page.classList.remove('is-loading', 'is-loading-reduced', 'is-revealing');
+        if (!revealed) document.dispatchEvent(new Event('landing-ready'));
+      }, 12000);
+    }
+  </script>
+  <script src="content.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/CustomEase.min.js" defer></script>
+  <script src="loader.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/vendor/lenis.min.js" defer></script>
+  <script src="motion.js" defer></script>
+</head>
+<body>
+<div class="site-loader" role="status" aria-label="Завантаження сторінки">
+  <div class="loader-heading" aria-hidden="true">
+    <div class="loader-brand brand-wordmark">Dr. Althea</div>
+    <div class="loader-title">345 Relief Cream</div>
+  </div>
+  <div class="loader-photos" aria-hidden="true">
+    <img class="loader-tile" data-photo="care-0" width="156" height="158" alt="">
+    <img class="loader-tile" data-photo="ingredient-0" width="210" height="202" alt="">
+    <img class="loader-tile" data-photo="relief-1" width="156" height="158" alt="">
+    <img class="loader-tile" data-photo="peace-1" width="156" height="158" alt="">
+    <img class="loader-tile" data-photo="lab" width="210" height="98" alt="">
+    <img class="loader-tile" data-photo="care-2" width="156" height="158" alt="">
+    <img class="loader-tile" data-photo="ingredient-2" width="210" height="202" alt="">
+    <img class="loader-tile" data-photo="texture" width="210" height="138" alt="">
+    <img class="loader-tile" data-photo="peace-3" width="156" height="158" alt="">
+    <img class="loader-tile" data-photo="review-2" width="198" height="210" alt="">
+    <img class="loader-tile" data-photo="ingredient-4" width="210" height="202" alt="">
+    <img class="loader-tile" data-photo="relief-2" width="156" height="158" alt="">
+    <img class="loader-tile" data-photo="peace-2" width="156" height="158" alt="">
+    <img class="loader-tile" data-photo="ingredient-1" width="210" height="202" alt="">
+    <img class="loader-tile" data-photo="portrait" width="210" height="138" alt="">
+    <img class="loader-tile" data-photo="care-1" width="156" height="158" alt="">
+    <img class="loader-tile" data-photo="product" width="210" height="141" alt="">
+    <img class="loader-tile" data-photo="ingredient-3" width="210" height="202" alt="">
+    <img class="loader-tile" data-photo="relief-0" width="156" height="158" alt="">
+    <img class="loader-tile" data-photo="hero" width="210" height="138" alt="">
+  </div>
+  <div class="loader-progress" aria-hidden="true"><span class="loader-count">0%</span></div>
+</div>
+<div id="landing">
+  <header class="hero" id="top">
+    <img class="hero-image" src="assets/hero.webp" fetchpriority="high" width="1512" height="994" alt="">
+    <div class="header"><span class="brand-wordmark">Dr. Althea</span><button id="cart-open" type="button" aria-haspopup="dialog">Корзина(<span id="cart-count">0</span>)</button></div>
+    <div class="hero-description"><span>Відновлювальний крем<br> для зволоження,</span><span>заспокоєння захисного<br> бар’єра шкіри</span></div>
+    <h1 class="wordmark"><span class="wordmark-line"><span>(345)</span></span><span class="wordmark-line"><span>Relief Cream</span><i class="title-baseline" aria-hidden="true"></i></span></h1>
+  </header>
+  <main>
+    <section class="editorial" id="peace" aria-label="Peace for your skin"></section>
+    <div class="header photo-header" id="photo-header" inert>
+      <span class="brand-wordmark">Dr. Althea</span><button id="photo-cart-open" type="button" aria-haspopup="dialog">Корзина(<span id="photo-cart-count">0</span>)</button>
+    </div>
+    <section class="ingredients" id="ingredients" aria-label="Компоненти"></section>
+    <figure class="captioned-banner focus-banner">
+      <img class="banner" src="assets/texture.webp" width="1512" height="994" alt="Легка текстура крему" loading="lazy">
+      <figcaption><span>Light as air</span><span>Calm your skin</span></figcaption>
+    </figure>
+    <section class="editorial" id="care" aria-label="For all skin types"></section>
+    <div class="floating-tube"><span class="tube-hover"><img src="assets/tube-wide.webp" width="1225" height="447" alt="Тюбик 345 Relief Cream" loading="lazy"></span></div>
+    <section class="formula" id="formula" aria-label="Формула 345">
+      <div><b>(3)</b><span class="formula-rule" aria-hidden="true"></span><p>3 компоненти проти постакне: ніацинамід, ресвератрол і дубильна кислота освітлюють шкіру та вирівнюють тон.</p></div>
+      <div><b>(4)</b><span class="formula-rule" aria-hidden="true"></span><p>4 компоненти для відновлення: кераміди, бета-глюкан, гіалуронова кислота та натрію ДНК зміцнюють захисний бар’єр.</p></div>
+      <div><b>(5)</b><span class="formula-rule" aria-hidden="true"></span><p>5 компонентів для заспокоєння: центела, мадекасосид, чайне дерево, зелений чай і PDRN знімають подразнення.</p></div>
+    </section>
+    <figure class="captioned-banner focus-banner">
+      <img class="banner" src="assets/portrait.webp" width="1512" height="994" alt="Догляд за шкірою" loading="lazy">
+      <figcaption><span>Soft touch</span><span>Touch of care</span></figcaption>
+    </figure>
+    <section class="editorial" id="relief" aria-label="Relief Cream 345 Dr. Althea"></section>
+    <section id="product" aria-label="Купити Relief Cream 345">
+      <figure class="captioned-banner">
+        <img class="banner" src="assets/product.webp" width="1512" height="1013" alt="Крем Dr. Althea 345 у тюбику та коробці" loading="lazy">
+        <figcaption><span>Daily skin relief</span><span>Skin in balance</span></figcaption>
+      </figure>
+      <div class="product-details">
+        <div class="price-row"><div>Ціна<strong id="product-price" aria-live="polite">890 грн</strong></div>
+          <div class="sizes" role="group" aria-label="Об’єм"><button type="button" data-size="15" aria-pressed="false">15 мл</button><button type="button" data-size="100" aria-pressed="true">100 мл</button></div>
+        </div>
+        <button class="action" type="button" id="add">(Додати до кошика)</button>
+        <div class="composition">
+          <p class="composition-preview" id="composition-preview"></p>
+          <button class="composition-toggle" id="composition-toggle" type="button" aria-expanded="false" aria-controls="composition">Читати далі</button>
+          <div id="composition"></div>
+        </div>
+      </div>
+    </section>
+    <section class="reviews" id="reviews" aria-label="Відгуки">
+      <button class="review-prev" aria-label="Попередній відгук"></button><div class="review-track" tabindex="0" aria-label="Відгуки покупців"></div><button class="review-next" aria-label="Наступний відгук"></button>
+    </section>
+    <div class="photo-banner"><img class="banner" src="assets/lab.webp" width="1524" height="708" alt="Лабораторія" loading="lazy"></div>
+  </main>
+  <footer>
+    <div class="footer-grid">
+      <section><h2>(Навігація)</h2><a href="#top">Головна</a><a href="#ingredients">Компоненти</a><a href="#formula">Формула 345</a><a href="#product">Продукт</a><a href="#reviews">Відгуки</a></section>
+      <section><h2>(Можна знайти)</h2><a href="https://www.instagram.com/dralthea_official/">Instagram</a><a href="mailto:dr.remedy1@gmail.com">Email</a></section>
+      <section><h2>(FAQ)</h2>
+        <details><summary>Для якого типу шкіри підходить крем?</summary><p>Dr.Althea 345 Relief Cream підходить для всіх типів шкіри, зокрема сухої, комбінованої, жирної та чутливої. Його формула спрямована на зволоження, заспокоєння та підтримку захисного бар’єра шкіри.</p></details>
+        <details><summary>Чи залишає крем липкість або жирний блиск?</summary><p>Крем має легку гель-кремову текстуру, яка швидко поглинається та не створює відчуття важкості. Результат може відрізнятися залежно від типу шкіри та кількості нанесеного засобу.</p></details>
+        <details><summary>Чи можна поєднувати крем з іншими засобами догляду?</summary><p>Так, крем можна поєднувати з тонерами, сироватками та іншими засобами щоденного догляду. Рекомендується наносити його після легших текстур, а вранці завершувати догляд сонцезахисним засобом.</p></details>
+      </section>
+    </div>
+    <div class="footer-wordmark">
+      <p class="wordmark"><span class="wordmark-line"><span>(345)</span></span><span class="wordmark-line"><span>Relief Cream</span><i class="title-baseline" aria-hidden="true"></i></span></p>
+    </div>
+    <div class="footer-credit"><span>© 2026</span><span>by Olena Zhyhailo</span></div>
+  </footer>
+</div>
+<section id="checkout" hidden aria-label="Оформлення замовлення">
+  <header class="checkout-header"><a id="checkout-back" class="back-arrow" href="#product" aria-label="Повернутися до продукту"></a><strong class="brand-wordmark">Dr. Althea</strong></header>
+  <form id="order-form">
+    <div class="checkout-fields">
+      <fieldset class="personal-fields"><legend>Особисті дані</legend>
+        <input name="lastName" aria-label="Прізвище" placeholder="Прізвище" autocomplete="family-name" required>
+        <input name="firstName" aria-label="Ім’я" placeholder="Ім’я" autocomplete="given-name" required>
+        <input name="phone" aria-label="Телефон" placeholder="Телефон" autocomplete="tel" type="tel" pattern="[+0-9 \(\)\-]{7,20}" required>
+        <input name="email" aria-label="E-mail" placeholder="E-mail" autocomplete="email" type="email" required>
+      </fieldset>
+      <fieldset><legend>Інформація про доставку</legend>
+        <div class="delivery-fields"><label>Місто<input name="city" placeholder="Введіть ваше місто" autocomplete="address-level2" required></label>
+        <label id="delivery-option" hidden>Варіанти доставки<select name="delivery"><option>Нова пошта</option><option>Укрпошта</option></select></label>
+        <label id="delivery-location" hidden><span>Номер відділення або поштомата</span><input name="branch" placeholder="Введіть номер" maxlength="40" required disabled></label></div>
+      </fieldset>
+      <fieldset id="payment-options" hidden><legend>Варіанти оплати</legend>
+        <select name="payment" aria-label="Варіант оплати"><option>Готівкою при отриманні</option><option>Карткою онлайн (демо)</option><option>Google Pay (демо)</option><option>Apple Pay (демо)</option></select>
+      </fieldset>
+    </div>
+    <aside class="order-summary"><h2>Ваше замовлення</h2>
+      <div class="summary-box"><div id="checkout-items"></div><div class="totals"><div><span>Підсумок</span><strong data-total></strong></div><div><span>Доставка</span><strong>За тарифом перевізника</strong></div><div class="grand-total"><span>Разом за товари</span><strong data-total></strong></div></div></div>
+      <button class="action" id="submit-order" type="submit" disabled>Оформити замовлення</button>
+    </aside>
+  </form>
+</section>
+<dialog class="cart" id="cart" aria-labelledby="cart-title">
+  <div class="cart-inner"><header><button id="cart-close" class="back-arrow" type="button" aria-label="Закрити корзину"></button><h2 id="cart-title">Корзина</h2></header>
+  <div id="cart-items"></div><a class="action" id="cart-checkout" href="#checkout">Оформити замовлення</a></div>
+</dialog>
+<dialog class="success" id="success" aria-labelledby="success-title">
+  <button type="button" id="success-close" aria-label="Закрити підтвердження">×</button>
+  <span class="checkmark" aria-hidden="true">✓</span><h2 id="success-title">Дякуємо за замовлення!</h2>
+  <p id="success-details"></p>
+  <p>Демонстраційне замовлення. Оплату й відправлення не виконано.</p>
+</dialog>
+<p id="notice" class="notice" role="status" aria-live="polite"></p>
+</body>
+</html>
